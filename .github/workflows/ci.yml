@@ -26,8 +26,8 @@ test:
   steps:
     - uses: actions/checkout@v7
     - uses: astral-sh/setup-uv@v10.4.2
-    with:
-      python-version: ${{ matrix.python-version }}
+      with:
+        python-version: ${{ matrix.python-version }}
     - run: uv sync --locked
     - run: uv run pytest --cov=regexlib --cov-branch --cov-report=term-missing
 
