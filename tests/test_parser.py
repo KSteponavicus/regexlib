@@ -3,7 +3,7 @@ import pytest
 from regexlib.ast import Alt, AnyChar, Char, Concat, Epsilon, Regex, Star
 from regexlib.parser import RegexSyntaxError, parse
 
-a,b,c = Char("a"),Char("b"),Char("c")
+a, b, c = Char("a"), Char("b"), Char("c")
 
 
 @pytest.mark.parametrize(
